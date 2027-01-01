@@ -1,0 +1,290 @@
+{
+  "rule": {
+    "recall": [
+      0.9402,
+      0.8893,
+      0.9564
+    ],
+    "precision": [
+      0.901,
+      0.8222,
+      0.9243
+    ],
+    "false_blocks_per_10k": [
+      283.7232,
+      138.1519,
+      542.0361
+    ],
+    "external_recall": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "tfidf +0": {
+    "pr_auc": [
+      0.9778,
+      0.9635,
+      0.992
+    ],
+    "recall": [
+      0.9601,
+      0.8792,
+      0.986
+    ],
+    "precision": [
+      0.9515,
+      0.9407,
+      0.9842
+    ],
+    "false_blocks_per_10k": [
+      134.3952,
+      18.9435,
+      380.0324
+    ],
+    "external_recall": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "external_by_fold": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "external_with_link": 0.0,
+    "external_without_link": 0.0,
+    "blocked_legitimate_with_link": "0/31",
+    "blocked_company_messages": "0/656"
+  },
+  "tfidf +100": {
+    "pr_auc": [
+      0.9771,
+      0.9614,
+      0.9906
+    ],
+    "recall": [
+      0.9601,
+      0.8811,
+      0.9861
+    ],
+    "precision": [
+      0.9498,
+      0.9384,
+      0.9873
+    ],
+    "false_blocks_per_10k": [
+      139.3728,
+      14.6939,
+      409.3717
+    ],
+    "external_recall": [
+      0.0829,
+      0.0584,
+      0.1118
+    ],
+    "external_by_fold": [
+      0.196,
+      0.121,
+      0.025,
+      0.068,
+      0.004
+    ],
+    "external_with_link": 0.1586,
+    "external_without_link": 0.0015,
+    "blocked_legitimate_with_link": "0/31",
+    "blocked_company_messages": "0/656"
+  },
+  "tfidf +600": {
+    "pr_auc": [
+      0.9762,
+      0.9551,
+      0.9883
+    ],
+    "recall": [
+      0.9348,
+      0.8319,
+      0.9698
+    ],
+    "precision": [
+      0.9556,
+      0.946,
+      0.987
+    ],
+    "false_blocks_per_10k": [
+      119.4624,
+      14.5333,
+      333.0624
+    ],
+    "external_recall": [
+      0.1679,
+      0.1221,
+      0.2167
+    ],
+    "external_by_fold": [
+      0.25,
+      0.261,
+      0.189,
+      0.086,
+      0.054
+    ],
+    "external_with_link": 0.3021,
+    "external_without_link": 0.0237,
+    "blocked_legitimate_with_link": "0/31",
+    "blocked_company_messages": "0/656"
+  },
+  "tfidf +912": {
+    "pr_auc": [
+      0.9762,
+      0.9566,
+      0.9866
+    ],
+    "recall": [
+      0.9058,
+      0.7792,
+      0.9518
+    ],
+    "precision": [
+      0.9597,
+      0.9501,
+      0.9949
+    ],
+    "false_blocks_per_10k": [
+      104.5296,
+      5.3913,
+      312.5311
+    ],
+    "external_recall": [
+      0.1586,
+      0.1113,
+      0.2073
+    ],
+    "external_by_fold": [
+      0.236,
+      0.225,
+      0.107,
+      0.164,
+      0.061
+    ],
+    "external_with_link": 0.2897,
+    "external_without_link": 0.0178,
+    "blocked_legitimate_with_link": "0/31",
+    "blocked_company_messages": "0/656"
+  },
+  "tfidf +600, links hidden": {
+    "pr_auc": [
+      0.9761,
+      0.9549,
+      0.9873
+    ],
+    "recall": [
+      0.8859,
+      0.7162,
+      0.9484
+    ],
+    "precision": [
+      0.9607,
+      0.9509,
+      0.9952
+    ],
+    "false_blocks_per_10k": [
+      99.552,
+      4.7823,
+      302.367
+    ],
+    "external_recall": [
+      0.0321,
+      0.0175,
+      0.049
+    ],
+    "external_by_fold": [
+      0.096,
+      0.039,
+      0.011,
+      0.014,
+      0.0
+    ],
+    "external_with_link": 0.0469,
+    "external_without_link": 0.0163,
+    "blocked_legitimate_with_link": "0/31",
+    "blocked_company_messages": "0/656"
+  },
+  "xlmr +0": {
+    "pr_auc": [
+      0.9547,
+      0.8998,
+      0.9688
+    ],
+    "recall": [
+      0.9004,
+      0.7543,
+      0.9524
+    ],
+    "precision": [
+      0.9595,
+      0.9487,
+      0.9951
+    ],
+    "false_blocks_per_10k": [
+      104.5296,
+      4.8309,
+      321.4773
+    ],
+    "external_recall": [
+      0.0064,
+      0.0,
+      0.0174
+    ],
+    "external_by_fold": [
+      0.0,
+      0.014,
+      0.014,
+      0.004,
+      0.0
+    ],
+    "external_with_link": 0.0041,
+    "external_without_link": 0.0089,
+    "blocked_legitimate_with_link": "0/31",
+    "blocked_company_messages": "0/656"
+  },
+  "xlmr +600": {
+    "pr_auc": [
+      0.9549,
+      0.9367,
+      0.9734
+    ],
+    "recall": [
+      0.9275,
+      0.8515,
+      0.9492
+    ],
+    "precision": [
+      0.9606,
+      0.95,
+      0.9924
+    ],
+    "false_blocks_per_10k": [
+      104.5296,
+      8.882,
+      308.5286
+    ],
+    "external_recall": [
+      0.1264,
+      0.0915,
+      0.1612
+    ],
+    "external_by_fold": [
+      0.032,
+      0.082,
+      0.186,
+      0.286,
+      0.046
+    ],
+    "external_with_link": 0.1821,
+    "external_without_link": 0.0667,
+    "blocked_legitimate_with_link": "0/31",
+    "blocked_company_messages": "0/656"
+  }
+}

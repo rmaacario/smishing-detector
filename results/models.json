@@ -1,0 +1,186 @@
+{
+  "tfidf": {
+    "pr_auc": [
+      0.9778,
+      0.9634,
+      0.992
+    ],
+    "precision": [
+      0.9265,
+      0.9068,
+      0.9561
+    ],
+    "recall": [
+      0.913,
+      0.7565,
+      0.9683
+    ],
+    "false_blocks_per_10k": [
+      199.104,
+      47.0561,
+      501.8163
+    ],
+    "brier": [
+      0.0138,
+      0.0053,
+      0.0243
+    ],
+    "ece": [
+      0.0093,
+      0.004,
+      0.0217
+    ],
+    "ece_before_calibration": 0.0175,
+    "precision_if_1_percent_are_scams": 0.3166,
+    "by_cost_of_a_false_block": {
+      "1": {
+        "recall": 0.9783,
+        "precision": 0.9424,
+        "false_blocks_per_10k": 164.2608
+      },
+      "10": {
+        "recall": 0.9601,
+        "precision": 0.9515,
+        "false_blocks_per_10k": 134.3952
+      },
+      "50": {
+        "recall": 0.7409,
+        "precision": 0.9785,
+        "false_blocks_per_10k": 44.7984
+      }
+    },
+    "external_recall": {
+      "all": 0.0,
+      "lowest_and_highest_fold": [
+        0.0,
+        0.0
+      ],
+      "with_link": 0.0,
+      "without_link": 0.0,
+      "by_type": {
+        "banking": {
+          "messages": 173,
+          "recall": 0.0
+        },
+        "others": {
+          "messages": 59,
+          "recall": 0.0
+        },
+        "delivery": {
+          "messages": 26,
+          "recall": 0.0
+        },
+        "spam": {
+          "messages": 10,
+          "recall": 0.0
+        },
+        "government": {
+          "messages": 5,
+          "recall": 0.0
+        },
+        "telecom": {
+          "messages": 5,
+          "recall": 0.0
+        },
+        "hey mum/dad": {
+          "messages": 2,
+          "recall": 0.0
+        }
+      }
+    }
+  },
+  "xlmr": {
+    "pr_auc": [
+      0.9547,
+      0.8998,
+      0.9688
+    ],
+    "precision": [
+      0.9203,
+      0.8857,
+      0.9462
+    ],
+    "recall": [
+      0.8786,
+      0.6742,
+      0.9537
+    ],
+    "false_blocks_per_10k": [
+      209.0592,
+      55.0945,
+      521.8325
+    ],
+    "brier": [
+      0.0172,
+      0.0072,
+      0.0297
+    ],
+    "ece": [
+      0.0101,
+      0.0074,
+      0.0223
+    ],
+    "ece_before_calibration": 0.0335,
+    "precision_if_1_percent_are_scams": 0.298,
+    "by_cost_of_a_false_block": {
+      "1": {
+        "recall": 0.9529,
+        "precision": 0.9564,
+        "false_blocks_per_10k": 119.4624
+      },
+      "10": {
+        "recall": 0.9004,
+        "precision": 0.9595,
+        "false_blocks_per_10k": 104.5296
+      },
+      "50": {
+        "recall": 0.8261,
+        "precision": 0.956,
+        "false_blocks_per_10k": 104.5296
+      }
+    },
+    "external_recall": {
+      "all": 0.0179,
+      "lowest_and_highest_fold": [
+        0.0,
+        0.0393
+      ],
+      "with_link": 0.0138,
+      "without_link": 0.0222,
+      "by_type": {
+        "banking": {
+          "messages": 173,
+          "recall": 0.0139
+        },
+        "others": {
+          "messages": 59,
+          "recall": 0.0441
+        },
+        "delivery": {
+          "messages": 26,
+          "recall": 0.0
+        },
+        "spam": {
+          "messages": 10,
+          "recall": 0.0
+        },
+        "government": {
+          "messages": 5,
+          "recall": 0.0
+        },
+        "telecom": {
+          "messages": 5,
+          "recall": 0.0
+        },
+        "hey mum/dad": {
+          "messages": 2,
+          "recall": 0.0
+        }
+      }
+    }
+  },
+  "only_one_model_right": {
+    "tfidf": 30,
+    "xlmr": 9
+  }
+}

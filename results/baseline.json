@@ -1,0 +1,277 @@
+{
+  "money_request_legitimate": 612,
+  "random split, raw text": {
+    "pr_auc": [
+      0.981,
+      0.9666,
+      0.9874
+    ],
+    "precision": [
+      0.9438,
+      0.9224,
+      0.9646
+    ],
+    "recall": [
+      0.9438,
+      0.8729,
+      0.9657
+    ],
+    "false_blocks_per_10k": [
+      154.3056,
+      41.2567,
+      377.8136
+    ],
+    "brier": [
+      0.0148,
+      0.0068,
+      0.0237
+    ],
+    "ece": [
+      0.0055,
+      0.0044,
+      0.0121
+    ],
+    "blocked_money_requests": 30,
+    "blocked_legitimate": 31
+  },
+  "grouped split, raw text": {
+    "pr_auc": [
+      0.9725,
+      0.9698,
+      0.9884
+    ],
+    "precision": [
+      0.9264,
+      0.8987,
+      0.9492
+    ],
+    "recall": [
+      0.9348,
+      0.816,
+      0.9745
+    ],
+    "false_blocks_per_10k": [
+      204.0816,
+      57.347,
+      487.2134
+    ],
+    "brier": [
+      0.0174,
+      0.0073,
+      0.03
+    ],
+    "ece": [
+      0.0112,
+      0.0046,
+      0.0253
+    ],
+    "blocked_money_requests": 38,
+    "blocked_legitimate": 41
+  },
+  "grouped split, masked text": {
+    "pr_auc": [
+      0.9778,
+      0.9634,
+      0.992
+    ],
+    "precision": [
+      0.9265,
+      0.9068,
+      0.9561
+    ],
+    "recall": [
+      0.913,
+      0.7565,
+      0.9683
+    ],
+    "false_blocks_per_10k": [
+      199.104,
+      47.0561,
+      501.8163
+    ],
+    "brier": [
+      0.0138,
+      0.0053,
+      0.0243
+    ],
+    "ece": [
+      0.0093,
+      0.004,
+      0.0217
+    ],
+    "blocked_money_requests": 38,
+    "blocked_legitimate": 40
+  },
+  "blocked_that_copy_a_scam": 12,
+  "grouped split, markers and digits removed": {
+    "pr_auc": [
+      0.9655,
+      0.9568,
+      0.9837
+    ],
+    "precision": [
+      0.9197,
+      0.8833,
+      0.9407
+    ],
+    "recall": [
+      0.913,
+      0.7602,
+      0.9666
+    ],
+    "false_blocks_per_10k": [
+      219.0144,
+      65.6886,
+      516.2081
+    ],
+    "brier": [
+      0.019,
+      0.0083,
+      0.0322
+    ],
+    "ece": [
+      0.012,
+      0.005,
+      0.0263
+    ],
+    "blocked_money_requests": 40,
+    "blocked_legitimate": 44
+  },
+  "grouped split, markers only": {
+    "pr_auc": [
+      0.7585,
+      0.6446,
+      0.8924
+    ],
+    "precision": [
+      0.8088,
+      0.676,
+      0.9189
+    ],
+    "recall": [
+      0.0996,
+      0.0367,
+      0.2759
+    ],
+    "false_blocks_per_10k": [
+      64.7088,
+      24.3297,
+      118.9335
+    ],
+    "brier": [
+      0.0889,
+      0.0318,
+      0.1544
+    ],
+    "ece": [
+      0.0968,
+      0.02,
+      0.2084
+    ],
+    "blocked_money_requests": 1,
+    "blocked_legitimate": 13
+  },
+  "five_seeds_masked_text": {
+    "random": [
+      {
+        "pr_auc": 0.9806,
+        "recall": 0.9801,
+        "false_blocks_per_10k": 134.3952
+      },
+      {
+        "pr_auc": 0.9787,
+        "recall": 0.9511,
+        "false_blocks_per_10k": 109.5072
+      },
+      {
+        "pr_auc": 0.9741,
+        "recall": 0.9692,
+        "false_blocks_per_10k": 194.1264
+      },
+      {
+        "pr_auc": 0.9789,
+        "recall": 0.9764,
+        "false_blocks_per_10k": 129.4176
+      },
+      {
+        "pr_auc": 0.9807,
+        "recall": 0.9764,
+        "false_blocks_per_10k": 129.4176
+      }
+    ],
+    "grouped": [
+      {
+        "pr_auc": 0.9778,
+        "recall": 0.913,
+        "false_blocks_per_10k": 199.104
+      },
+      {
+        "pr_auc": 0.9813,
+        "recall": 0.9167,
+        "false_blocks_per_10k": 223.992
+      },
+      {
+        "pr_auc": 0.9796,
+        "recall": 0.9203,
+        "false_blocks_per_10k": 228.9696
+      },
+      {
+        "pr_auc": 0.9815,
+        "recall": 0.9475,
+        "false_blocks_per_10k": 219.0144
+      },
+      {
+        "pr_auc": 0.9753,
+        "recall": 0.9457,
+        "false_blocks_per_10k": 223.992
+      }
+    ]
+  },
+  "rule: number plus money request": {
+    "precision": 0.901,
+    "recall": 0.9402,
+    "false_blocks_per_10k": 283.7
+  },
+  "held_out_campaigns": [
+    {
+      "messages": 30,
+      "recall": 1.0,
+      "scams_left_in_training": 184
+    },
+    {
+      "messages": 55,
+      "recall": 1.0,
+      "scams_left_in_training": 173
+    },
+    {
+      "messages": 37,
+      "recall": 1.0,
+      "scams_left_in_training": 182
+    },
+    {
+      "messages": 61,
+      "recall": 1.0,
+      "scams_left_in_training": 175
+    },
+    {
+      "messages": 188,
+      "recall": 0.9574,
+      "scams_left_in_training": 60
+    },
+    {
+      "messages": 95,
+      "recall": 1.0,
+      "scams_left_in_training": 168
+    },
+    {
+      "messages": 9,
+      "recall": 1.0,
+      "scams_left_in_training": 490
+    },
+    {
+      "messages": 77,
+      "recall": 0.987,
+      "scams_left_in_training": 160
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "messages": {
+    "Legitimate": 2009,
+    "Smishing": 552
+  },
+  "source_by_label": {
+    "Legitimate": {
+      "fb": 400,
+      "sms": 1609
+    },
+    "Smishing": {
+      "fb": 0,
+      "sms": 552
+    }
+  },
+  "signal_rate_by_label": {
+    "mobile_number": {
+      "Legitimate": 0.1712,
+      "Smishing": 0.971
+    },
+    "link": {
+      "Legitimate": 0.0154,
+      "Smishing": 0.0
+    },
+    "amount": {
+      "Legitimate": 0.4107,
+      "Smishing": 0.0054
+    },
+    "forwarded_prefix": {
+      "Legitimate": 0.002,
+      "Smishing": 0.0
+    },
+    "accented_letter": {
+      "Legitimate": 0.2852,
+      "Smishing": 0.2754
+    }
+  },
+  "repeated_after_masking": 70,
+  "near_duplicate_groups": {
+    "0.6": {
+      "groups": 1521,
+      "largest": [
+        389,
+        102,
+        92,
+        47,
+        46
+      ],
+      "with_both_labels": 3
+    },
+    "0.7": {
+      "groups": 1867,
+      "largest": [
+        120,
+        92,
+        47,
+        45,
+        39
+      ],
+      "with_both_labels": 13
+    },
+    "0.8": {
+      "groups": 2068,
+      "largest": [
+        92,
+        47,
+        45,
+        21,
+        18
+      ],
+      "with_both_labels": 10
+    }
+  },
+  "legitimate_close_to_a_scam": {
+    "0.6": 21,
+    "0.7": 14,
+    "0.8": 10
+  }
+}

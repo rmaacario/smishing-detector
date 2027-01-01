@@ -48,8 +48,13 @@ def main():
         f"| {label} | {models[k]['ece_before_calibration']:.3f} | {models[k]['ece'][0]:.3f} |"
         for k, label in (("tfidf", "TF-IDF"), ("xlmr", "XLM-R"))
     ]
+    load = ["| Copies | Requests at a time | Messages per second | Median | 95% within | 99% within |", "|---|---|---|---|---|---|"] + [
+        f"| {r['copies']} | {r['clients']} | {r['messages_per_second']:.0f} | {r['p50_ms']:.0f} ms | {r['p95_ms']:.0f} ms | {r['p99_ms']:.0f} ms |"
+        for r in json.loads((RESULTS / "load.json").read_text()).values()
+    ]
     text = (ROOT / "README.md").read_text()
-    for name, block in (("main", main_table), ("leakage", leakage), ("links", [links]), ("calibration", calibration)):
+    for name, block in (("main", main_table), ("leakage", leakage), ("links", [links]), ("calibration", calibration),
+                        ("load", load)):
         text, n = re.subn(
             rf"(<!-- {name} -->\n).*?(\n<!-- /{name} -->)", lambda m: m[1] + "\n".join(block) + m[2], text, flags=re.S)
         assert n == 1, name

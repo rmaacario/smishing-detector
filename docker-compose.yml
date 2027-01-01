@@ -1,0 +1,25 @@
+services:
+  api:
+    build: .
+    ports: ["127.0.0.1:${PORTS:-8100}:8000"]
+    environment:
+      DATABASE_URL: postgresql://smishing:${POSTGRES_PASSWORD:-local-only}@db/smishing
+      HASH_KEY: ${HASH_KEY:-local-only}
+      SHADOW_MODE: ${SHADOW_MODE:-false}
+      MODEL_PATH: /model/model.joblib
+      OMP_NUM_THREADS: 1
+    volumes: ["./data/model.joblib:/model/model.joblib:ro"]
+    depends_on:
+      db: {condition: service_healthy}
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: smishing
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-only}
+    volumes: ["db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U smishing"]
+      interval: 2s
+      retries: 20
+volumes:
+  db:

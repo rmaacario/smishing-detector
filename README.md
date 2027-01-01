@@ -60,6 +60,32 @@ The main table uses the threshold that minimizes cost when one wrongly blocked m
 
 Messages are masked before any model sees them, using Microsoft Presidio with a Portuguese spaCy model and custom recognizers for Mozambican phone numbers, CPF, account numbers and one-time codes. Amounts are kept. The quality of the masking has not been measured yet.
 
+## Service
+
+![The demo page checking four made-up messages](docs/demo.gif)
+
+The TF-IDF model with the Spanish scams also runs as an API with a small demo page. Each message is masked, scored and answered with deliver, review or block. The messages in the recording are made up.
+
+- **Storage:** PostgreSQL keeps each decision with a keyed hash of the message. Only messages sent to review keep their text, masked, for 30 days.
+- **Failures:** if the model crashes or takes more than half a second, the message is delivered. If the database is down, the API still answers and marks the decision as not saved. Those decisions are lost, and each answer takes about half a second longer.
+- **Shadow mode:** with `SHADOW_MODE=true`, the API records what it would block and delivers everything.
+- **Overload:** each copy holds up to 32 messages at a time and answers 503 to the rest.
+- **Monitoring:** `/metrics` has Prometheus counters for decisions, failures and latency.
+
+Load test on an Apple M5, with the API, the database and the test client on the same machine. Each row is the median of three rounds of six seconds.
+
+<!-- load -->
+| Copies | Requests at a time | Messages per second | Median | 95% within | 99% within |
+|---|---|---|---|---|---|
+| 1 | 1 | 184 | 5 ms | 7 ms | 7 ms |
+| 1 | 8 | 271 | 28 ms | 37 ms | 66 ms |
+| 1 | 32 | 278 | 112 ms | 138 ms | 152 ms |
+| 2 | 32 | 343 | 90 ms | 126 ms | 140 ms |
+| 4 | 32 | 532 | 53 ms | 91 ms | 150 ms |
+<!-- /load -->
+
+Two copies are only a little faster than one. I have not looked into what limits them, and the shared machine may be part of it.
+
 ## Limits
 
 - The training data covers one country and one type of scam.
@@ -68,7 +94,7 @@ Messages are masked before any model sees them, using Microsoft Presidio with a 
 - Some labels conflict: a few scams forwarded to a friend are labelled legitimate. They were kept as they are.
 - XLM-R was trained with one random seed, and its outside recall varies a lot between folds.
 - The hand-written rule was created after looking at the data.
-- This is a personal project and has not run on live traffic.
+- The API has no authentication, uses default local passwords unless `POSTGRES_PASSWORD` and `HASH_KEY` are set, and has only run on my computer. This is a personal project and has not seen live traffic.
 
 ## Run it
 
@@ -80,6 +106,14 @@ make data
 make results
 make test
 ```
+
+To start the API and the demo page at http://127.0.0.1:8100, run this after `make setup` and `make data`, with Docker open:
+
+```bash
+make service
+```
+
+`make load` runs the load test for one copy. For more copies, run `PORTS=8100-8103 docker compose up -d --scale api=4` and pass the ports to `scripts/load_test.py`. `make stop` shuts everything down.
 
 `make results` needs the XLM-R scores. `make train` creates them: ten fine-tuning runs, about 70 minutes on an Apple M5 GPU.
 

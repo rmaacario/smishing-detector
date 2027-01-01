@@ -1,0 +1,82 @@
+{
+  "1 copies, 1 clients": {
+    "copies": 1,
+    "clients": 1,
+    "messages_per_second": 183.5,
+    "p50_ms": 5.3,
+    "p95_ms": 6.7,
+    "p99_ms": 7.3,
+    "outcomes": {
+      "score": 1101
+    },
+    "all_rounds": [
+      178.5,
+      183.5,
+      186.7
+    ]
+  },
+  "1 copies, 8 clients": {
+    "copies": 1,
+    "clients": 8,
+    "messages_per_second": 270.8,
+    "p50_ms": 27.7,
+    "p95_ms": 37.4,
+    "p99_ms": 65.8,
+    "outcomes": {
+      "score": 1631
+    },
+    "all_rounds": [
+      264.6,
+      270.8,
+      298.6
+    ]
+  },
+  "1 copies, 32 clients": {
+    "copies": 1,
+    "clients": 32,
+    "messages_per_second": 277.5,
+    "p50_ms": 111.7,
+    "p95_ms": 137.7,
+    "p99_ms": 152.4,
+    "outcomes": {
+      "score": 1693
+    },
+    "all_rounds": [
+      262.4,
+      277.5,
+      288.7
+    ]
+  },
+  "2 copies, 32 clients": {
+    "copies": 2,
+    "clients": 32,
+    "messages_per_second": 342.9,
+    "p50_ms": 90.2,
+    "p95_ms": 125.8,
+    "p99_ms": 139.6,
+    "outcomes": {
+      "score": 2084
+    },
+    "all_rounds": [
+      296.6,
+      342.9,
+      361.5
+    ]
+  },
+  "4 copies, 32 clients": {
+    "copies": 4,
+    "clients": 32,
+    "messages_per_second": 532.5,
+    "p50_ms": 53.1,
+    "p95_ms": 91.3,
+    "p99_ms": 150.2,
+    "outcomes": {
+      "score": 3218
+    },
+    "all_rounds": [
+      478.4,
+      532.5,
+      547.6
+    ]
+  }
+}

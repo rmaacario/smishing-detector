@@ -16,6 +16,8 @@ A scam detector for SMS, tested on the dataset it was trained on and on scams fr
 
 95% intervals in parentheses, resampling groups of near-duplicate messages. The first two columns come from 2,561 Mozambican messages (552 scams). The last one comes from 280 Portuguese scams reported by users in a separate study, never used for training.
 
+Built with Python, scikit-learn, PyTorch, Transformers (XLM-R), Microsoft Presidio, spaCy, FastAPI, PostgreSQL, Prometheus and Docker.
+
 ## What happened
 
 Nearly every scam in the training data asks for a money transfer. A made-up example:
